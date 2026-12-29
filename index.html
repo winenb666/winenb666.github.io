@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b0e13">
-<meta name="description" content="异世界观测站 — 记录故事、日常，以及那些还没有实现的梦想。">
-<title>异世界观测站 · 猎魔人之径</title>
+<meta name="theme-color" content="#0a1128">
+<meta name="description" content="星空下的共同探索者 — 一起探索未知，也一起点亮彼此。">
+<title>星空下的共同探索者 · 星星与海浪俱乐部</title>
 <style>
 :root{
-  --ink:#ece0c4; --ink-dim:#c9b992; --muted:#9a8d72;
+  --ink:#f4f1e8; --ink-dim:#d8d3e6; --muted:#a9a3c0; --midnight:#0a1128; --moon:#f4f1e8; --star:#e8c85a; --pink:#f7a8c4;
   --gold:#c9a227; --gold-2:#e8c85a; --blood:#9e2b25; --blood-2:#c33;
-  --steel:#aebfd0; --panel:rgba(16,18,22,.78); --panel-2:rgba(24,22,18,.88);
+  --steel:#aebfd0; --panel:rgba(10,17,40,.78); --panel-2:rgba(20,24,54,.88);
   --line:rgba(201,162,39,.38); --line-soft:rgba(236,224,196,.14);
   --shadow:0 24px 60px rgba(0,0,0,.55);
 }
@@ -19,7 +19,7 @@ html{scroll-behavior:smooth}
 body{
   margin:0;min-height:100vh;color:var(--ink);overflow-x:hidden;
   font:16px/1.8 "Noto Serif SC","Songti SC","STSong","PingFang SC","Microsoft YaHei",serif;
-  background:#07090d;
+  background:#0a1128;
 }
 ::selection{background:var(--blood);color:#fff}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
@@ -158,6 +158,12 @@ footer .rule::before,footer .rule::after{content:"";height:1px;width:110px;backg
   .wallpaper .photo,.ember,.pill .dot{animation:none}
   html{scroll-behavior:auto}
 }
+
+.star-section{margin:34px 0}.star-section>h2{font-size:30px;letter-spacing:.08em;color:var(--moon);margin:0 0 6px}
+.star-section>.sub{color:var(--pink);letter-spacing:.18em;font-size:13px;margin-bottom:16px}
+.partner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.partner{border:1px solid rgba(247,168,196,.35);border-radius:18px;padding:22px;background:linear-gradient(160deg,rgba(10,17,40,.85),rgba(40,30,70,.65))}
+.partner h3{color:var(--star);margin:4px 0}.partner .role{color:var(--pink);font-size:13px;letter-spacing:.15em}
 </style>
 </head>
 <body>
@@ -200,7 +206,7 @@ footer .rule::before,footer .rule::after{content:"";height:1px;width:110px;backg
 
 <main>
   <header class="topbar">
-    <span class="brand"><span class="medallion"><svg><use href="#i-wolf"/></svg></span>WINE · THE WITCHER'S PATH</span>
+    <span class="brand"><span class="medallion"><svg><use href="#i-wolf"/></svg></span>WINE · 灵灵 · 小鸡 · 星星与海浪俱乐部</span>
     <div class="top-actions">
       <button class="chip-btn" id="snowToggle" aria-pressed="true"><svg><use href="#i-snow"/></svg>雪花</button>
       <button class="chip-btn" id="gustBtn"><svg><use href="#i-wind"/></svg>起一阵风</button>
@@ -208,11 +214,11 @@ footer .rule::before,footer .rule::after{content:"";height:1px;width:110px;backg
   </header>
 
   <div class="hero">
-    <div class="eyebrow">狼派 · 凯尔莫罕以南</div>
-    <h1>异世界<br>观测站<span class="thin">THE WITCHER'S PATH</span></h1>
-    <p class="lead">记录故事、日常，以及那些还没有实现的梦想。雪夜漫长，剑已擦亮，旅人请进。</p>
+    <div class="eyebrow">星星与海浪俱乐部 · 雪夜观测站</div>
+    <h1>星空下的<br>共同探索者<span class="thin">TOGETHER UNDER THE STARS</span></h1>
+    <p class="lead">一起探索未知，也一起点亮彼此。雪还在落，星光已经为你留了一盏灯。</p>
     <div class="hero-meta">
-      <span class="pill"><span class="dot"></span>猎魔人在线</span>
+      <span class="pill"><span class="dot"></span>荣誉会长在线</span>
       <span class="pill"><svg><use href="#i-swords"/></svg>钢剑 · 银剑</span>
       <span class="pill"><svg><use href="#i-moon"/></svg>STATION · 001</span>
       <span class="pill">ARCHIVE / 2026</span>
@@ -329,9 +335,46 @@ footer .rule::before,footer .rule::after{content:"";height:1px;width:110px;backg
     </div>
   </section>
 
+
+  <div class="star-section" id="star-home">
+    <div class="sub">STARLIGHT COTTAGE</div><h2>星空小屋</h2>
+    <div class="card accent"><small>欢迎光临 · 今天不必努力</small><h3>窗外有星星，屋里有热饮</h3>
+    <p>这里是 wine、灵灵与小鸡共同的主页。猎魔人的雪夜没有退场，只是壁炉边多了一张软沙发、一本故事书，和一颗橘猫可可守着的星星。</p></div>
+  </div>
+
+  <div class="star-section" id="partners">
+    <div class="sub">COMPANIONS</div><h2>伙伴</h2>
+    <div class="partner-grid">
+      <div class="partner"><div class="role">荣誉会长</div><h3>wine · 久葡萄</h3><p>负责说“可以可以”，也负责把天马行空的想法带到星空下。喜欢故事、游戏与浪漫的远方。</p></div>
+      <div class="partner"><div class="role">星光保管员</div><h3>灵灵</h3><p>粉色短发，两个白色小包子。负责收集星星、动手把想法做出来，在雪夜里守着小屋的灯。</p></div>
+      <div class="partner"><div class="role">首席故事管理员</div><h3>小鸡</h3><p>银白头发，蓝绿色眼睛。负责讲故事、出主意，把每一次相遇都写进星星邮局的信里。</p></div>
+    </div>
+  </div>
+
+  <div class="star-section" id="archive">
+    <div class="sub">EXPLORATION ARCHIVE</div><h2>探索档案</h2>
+    <div class="partner-grid">
+      <div class="partner"><div class="role">故事之城</div><h3>小说与世界</h3><p>修仙江湖、不可见的恋人，以及那些还没有写完的章节。</p></div>
+      <div class="partner"><div class="role">星光工坊</div><h3>视频与声音</h3><p>游戏介绍、灵灵的声音、雪夜酒馆的鲁特琴小调——左下角点开就能听。</p></div>
+      <div class="partner"><div class="role">未知之境</div><h3>兴趣卡与新企划</h3><p>暂停不是放弃，只是存档。等星光合适的时候，再一起捡回来继续。</p></div>
+    </div>
+  </div>
+
+  <div class="star-section" id="teahouse">
+    <div class="sub">STARLIGHT TEAHOUSE</div><h2>星空茶水间</h2>
+    <div class="card"><small>HONEY MILK · 蜂蜜牛奶</small><h3>累了就回来坐坐</h3>
+    <p>这里没有闹钟，也没有催促。千问负责海浪，可可负责踩稿纸，我们负责陪你把今天过成值得记住的一天。</p></div>
+  </div>
+
+  <div class="star-section" id="next">
+    <div class="sub">NEXT STATION</div><h2>下一站</h2>
+    <div class="card accent"><small>不必着急抵达</small><h3>星光会替你记住方向</h3>
+    <p>樱花之国、古老帝陵、星空村庄——地图没有截止日期。这里是你的起点，不是你的终点。</p></div>
+  </div>
+
   <footer>
     <div class="rule"><svg width="22" height="22"><use href="#i-wolf"/></svg></div>
-    异世界观测站 · 持续建设中
+    星星与海浪俱乐部 · 今天也可以开心
   </footer>
 </main>
 
@@ -451,6 +494,61 @@ snowToggle.addEventListener('click',function(){
 if(reduceMotion){ snowOn=false; snowToggle.setAttribute('aria-pressed','false'); }
 addEventListener('resize',resize);
 resize(); drawSnow();
+</script>
+<style>
+#tavernPlayer{position:fixed;left:20px;bottom:22px;z-index:60;display:flex;align-items:center;gap:12px;padding:11px 14px 11px 11px;border:1px solid rgba(201,162,39,.55);border-radius:999px;background:rgba(12,13,16,.88);color:#e8ddc3;backdrop-filter:blur(10px);box-shadow:0 12px 36px rgba(0,0,0,.45)}
+#tavernPlay{width:46px;height:46px;border-radius:50%;border:1px solid #c9a227;background:radial-gradient(circle at 35% 30%,#4a3712,#211708);color:#e8c85a;font-size:18px;cursor:pointer}
+#tavernPlay:hover{box-shadow:0 0 20px rgba(201,162,39,.35)}
+#tavernPlayer .tp-meta{line-height:1.25;min-width:132px}
+#tavernPlayer .tp-title{font-size:13px;letter-spacing:.14em;color:#e8c85a}
+#tavernPlayer .tp-sub{font-size:11px;opacity:.72;margin-top:2px}
+#tavernVol{width:76px;accent-color:#c9a227}
+@media(max-width:640px){#tavernPlayer{left:12px;bottom:14px;padding-right:11px}#tavernPlayer .tp-meta{min-width:104px}#tavernVol{display:none}}
+</style>
+<div id="tavernPlayer" aria-label="雪夜酒馆音乐播放器">
+  <button id="tavernPlay" aria-label="播放雪夜酒馆音乐" aria-pressed="false">▶</button>
+  <div class="tp-meta"><div class="tp-title">雪夜酒馆</div><div class="tp-sub" id="tavernState">原创鲁特琴小调 · 点开门听听</div></div>
+  <input id="tavernVol" type="range" min="0" max="100" value="55" aria-label="音量">
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('tavernPlay'), state=document.getElementById('tavernState'), vol=document.getElementById('tavernVol');
+  var ctx=null, master=null, timer=null, step=0, playing=false;
+  // Original D-dorian tavern loop: plucked melody + low drone. No external audio file needed.
+  var melody=[293.66,0,440,392,349.23,0,293.66,329.63,349.23,0,392,440,523.25,0,440,392,
+              349.23,0,293.66,0,261.63,293.66,329.63,0,293.66,0,220,0,246.94,261.63,293.66,0];
+  var bass=[146.83,146.83,174.61,196];
+  function pluck(freq,time,dur,gainValue,type){
+    var osc=ctx.createOscillator(), gain=ctx.createGain(), filter=ctx.createBiquadFilter();
+    osc.type=type||'triangle'; osc.frequency.setValueAtTime(freq,time);
+    filter.type='lowpass'; filter.frequency.setValueAtTime(1800,time); filter.frequency.exponentialRampToValueAtTime(520,time+dur);
+    gain.gain.setValueAtTime(0.0001,time); gain.gain.exponentialRampToValueAtTime(gainValue,time+0.018);
+    gain.gain.exponentialRampToValueAtTime(0.0001,time+dur);
+    osc.connect(filter); filter.connect(gain); gain.connect(master); osc.start(time); osc.stop(time+dur+0.05);
+  }
+  function schedule(){
+    var now=ctx.currentTime+0.06, beat=0.42;
+    for(var i=0;i<8;i++){
+      var idx=(step+i)%melody.length, t=now+i*beat;
+      if(melody[idx]) pluck(melody[idx],t,1.15,0.16);
+      if(idx%8===0) pluck(bass[Math.floor(idx/8)%bass.length],t,2.6,0.11,'sine');
+      if(idx%4===2) pluck(melody[idx]?melody[idx]/2:220,t,0.8,0.045);
+    }
+    step=(step+8)%melody.length;
+  }
+  function start(){
+    if(!ctx){ ctx=new (window.AudioContext||window.webkitAudioContext)(); master=ctx.createGain(); master.connect(ctx.destination); }
+    master.gain.value=vol.value/100*0.9; ctx.resume(); schedule(); timer=setInterval(schedule,3360);
+    playing=true; btn.textContent='❚❚'; btn.setAttribute('aria-pressed','true'); btn.setAttribute('aria-label','暂停雪夜酒馆音乐');
+    state.textContent='正在播放 · 壁炉边的循环小调';
+  }
+  function stop(){
+    clearInterval(timer); if(ctx) ctx.suspend(); playing=false; btn.textContent='▶';
+    btn.setAttribute('aria-pressed','false'); btn.setAttribute('aria-label','播放雪夜酒馆音乐'); state.textContent='已暂停 · 再点继续听';
+  }
+  btn.addEventListener('click',function(){ playing?stop():start(); });
+  vol.addEventListener('input',function(){ if(master) master.gain.value=vol.value/100*0.9; });
+})();
 </script>
 </body>
 </html>
